@@ -341,7 +341,7 @@ const COLS = [[COL.cyan, COL.violet], [COL.pink, COL.violet], [COL.blue, COL.cya
 const detailsEl = document.getElementById('details'), tlEl = document.getElementById('tl'), briefEl = document.getElementById('brief'), toast = document.getElementById('toast');
 const buildBrief = () => {
   const d = detailsEl.value.trim();
-  return `Hi Heri, I found your portfolio.\n\nI'd like to build ${state.name}.\nTimeline: ${tlEl.value}.${d ? `\nDetails: ${d}` : ''}\n\nCould we talk about scope and next steps?`;
+  return `Hi Heri, I found your portfolio. I'd like to build ${state.name}.\nTimeline: ${tlEl.value}.${d ? `\nDetails: ${d}` : ''}\nCould we talk about scope and next steps?`;
 };
 const refreshBrief = () => { briefEl.textContent = buildBrief(); };
 document.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
